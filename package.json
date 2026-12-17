@@ -1,0 +1,40 @@
+{
+  "name": "mc0de-redirect-trace",
+  "version": "1.0.0",
+  "description": "Trace one public HTTP redirect chain with privacy-safe hop identifiers",
+  "author": "mC0de",
+  "homepage": "https://mc0de.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ximoex/mc0de-redirect-trace.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ximoex/mc0de-redirect-trace/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "main": "mc0de-redirect-trace.cjs",
+  "bin": {
+    "mc0de-redirect-trace": "./mc0de-redirect-trace.cjs"
+  },
+  "scripts": {
+    "test": "node --test test.cjs"
+  },
+  "files": [
+    "mc0de-redirect-trace.cjs",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "keywords": [
+    "mc0de",
+    "cli",
+    "nodejs",
+    "developer-tools",
+    "redirect-trace",
+    "redirect",
+    "trace"
+  ]
+}
